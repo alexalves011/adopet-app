@@ -14,5 +14,15 @@ declare module "*.css" {
 }
 
 declare module "simple-auth-storage" {
-  export const generateToken: () => string;
+  import type { User } from "./src/types";
+
+  interface AuthStorage {
+    generateToken: () => string;
+    saveUser: (user: User, token: string) => void;
+    getUser: () => User | null;
+    isLoggedIn: () => boolean;
+  }
+
+  const authStorage: AuthStorage;
+  export default authStorage;
 }
