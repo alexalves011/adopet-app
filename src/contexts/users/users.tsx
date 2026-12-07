@@ -39,7 +39,7 @@ export const UsersProvider = ({ children }: { children: React.ReactNode }) => {
       user,
     );
 
-    const token = authStorage.generateToken(data);
+    const token = authStorage.generateToken();
     authStorage.saveUser(data, token);
     return data;
   };
@@ -70,7 +70,7 @@ export const UsersProvider = ({ children }: { children: React.ReactNode }) => {
   const login = async (userLogin: UserLogin) => {
     const user = await validateUser(userLogin);
     if (user) {
-      const token = authStorage.generateToken(user);
+      const token = authStorage.generateToken();
       authStorage.saveUser(user, token);
     }
     return user;

@@ -92,6 +92,13 @@
       "phone": "3299999999",
       "city": "",
       "about": ""
+    },
+    {
+      "id": "8299",
+      "name": "Alex Alves Da Silva",
+      "email": "alexalves@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456"
     }
   ]
 }
