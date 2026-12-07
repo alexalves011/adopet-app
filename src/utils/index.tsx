@@ -2,7 +2,7 @@ type HttpMethod = "GET" | "POST" | "PUT";
 
 export async function fetchData<T, U = undefined>(
   url: string,
-  method: HttpMethod | "GET",
+  method?: HttpMethod | "GET",
   body?: U,
   headers?: Record<string, string>,
 ): Promise<T> {
